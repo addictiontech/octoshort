@@ -1,9 +1,10 @@
 {
  "actions": [],
  "allow_rename": 1,
+ "autoname": "autoincrement",
  "creation": "2025-08-22 13:33:04.826406",
  "doctype": "DocType",
- "engine": "MyISAM",
+ "engine": "InnoDB",
  "field_order": [
   "section_break_ekre",
   "ip",
@@ -71,10 +72,11 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-08-22 13:36:54.026250",
+ "modified": "2025-08-22 14:12:10.446095",
  "modified_by": "Administrator",
  "module": "Octoshort",
  "name": "Short Link Click",
+ "naming_rule": "Autoincrement",
  "owner": "Administrator",
  "permissions": [
   {

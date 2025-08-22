@@ -5,6 +5,7 @@ app_description = "Octoshort is a fast and reliable link shortener that helps yo
 app_email = "puspoadipra@gmail.com"
 app_license = "agpl-3.0"
 
+website_path_resolver = "octoshort.utils.path_resolver"
 # Apps
 # ------------------
 

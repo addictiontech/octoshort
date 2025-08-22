@@ -40,8 +40,13 @@
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
- "links": [],
- "modified": "2025-08-21 16:20:53.421940",
+ "links": [
+  {
+   "link_doctype": "Short Link Click",
+   "link_fieldname": "link"
+  }
+ ],
+ "modified": "2025-08-22 14:05:01.656914",
  "modified_by": "Administrator",
  "module": "Octoshort",
  "name": "Short Link",
